@@ -1,0 +1,1 @@
+De database bestanden worden via breinbaas gegenereerd, gebruik de mini database optie om enkel id, x, y op te slaan. Kopieer vervolgens de bestanden naar deze map.
